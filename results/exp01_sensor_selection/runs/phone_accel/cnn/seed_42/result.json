@@ -1,0 +1,73 @@
+{
+  "configuration": "phone_accel",
+  "model": "cnn",
+  "seed": 42,
+  "smoke": false,
+  "training": {
+    "learning_rate": 0.001,
+    "batch_size": 128,
+    "max_epochs": 50,
+    "patience": 5,
+    "selection": "macro_f1_then_lower_loss",
+    "seeds": [
+      42,
+      43,
+      44
+    ]
+  },
+  "epochs": 19,
+  "best_epoch": 14,
+  "selection_f1": 0.2559070364759148,
+  "selection_loss": 2.257446765899658,
+  "training_seconds": 18.308591200009687,
+  "parameters": 11986,
+  "weight_bytes": 47944,
+  "checkpoint_bytes": 176414,
+  "dataset_fingerprint": "0af6b3afdd4b9a9c91e1a97e1d6639366b98a20f59a35fadb737fda12d1cabcb",
+  "channels": [
+    "phone_accel_x",
+    "phone_accel_y",
+    "phone_accel_z"
+  ],
+  "normalization": {
+    "mean": [
+      0.8289253134571389,
+      -1.7046669106030208,
+      0.2141986900925793
+    ],
+    "scale": [
+      5.883047579434749,
+      6.490817097561611,
+      5.098988158371851
+    ]
+  },
+  "tensorflow_version": "2.21.0",
+  "validation": {
+    "accuracy": 0.2688086210337258,
+    "macro_precision": 0.26401315198425057,
+    "macro_recall": 0.2669847120342799,
+    "macro_f1": 0.2559070364759148,
+    "windows": 5011,
+    "participants": 8
+  },
+  "class_codes": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "J",
+    "K",
+    "L",
+    "M",
+    "O",
+    "P",
+    "Q",
+    "R",
+    "S"
+  ]
+}

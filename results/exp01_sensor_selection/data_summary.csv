@@ -1,0 +1,5 @@
+device,split,participants,classes,windows,accel_reference,gyro_reference,discarded_vs_accel,retained_vs_accel_percent
+watch,train,35,18,21628,21894,21630,266,98.785055266283
+watch,validation,8,18,5027,5028,5027,1,99.98011137629275
+phone,train,35,18,21715,21994,21767,279,98.73147221969629
+phone,validation,8,18,5011,5077,5015,66,98.70001969667126

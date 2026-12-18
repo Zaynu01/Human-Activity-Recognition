@@ -1,0 +1,3 @@
+model,mean_gain,improving_seeds,meets_practical_threshold
+cnn,-0.00869032545420064,1,False
+tcn,-0.0039375698874567116,2,False

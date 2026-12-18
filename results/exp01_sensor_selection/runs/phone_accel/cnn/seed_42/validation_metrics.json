@@ -1,0 +1,8 @@
+{
+  "accuracy": 0.2688086210337258,
+  "macro_precision": 0.26401315198425057,
+  "macro_recall": 0.2669847120342799,
+  "macro_f1": 0.2559070364759148,
+  "windows": 5011,
+  "participants": 8
+}

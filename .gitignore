@@ -15,6 +15,11 @@ Thumbs.db
 # Keep the activity labels and leave the WISDM recordings local.
 /data/*
 !/data/activity_key.txt
+!/data/README.md
+!/data/processed/
+/data/processed/*
+!/data/processed/*.csv
+!/data/processed/*.json
 
 # Model weights and cached arrays
 *.keras
@@ -28,6 +33,11 @@ Thumbs.db
 
 /results/**
 !/results/**/
+!/results/exp0[1-5]_*/**/*.csv
+!/results/exp0[1-5]_*/**/*.json
+!/results/exp0[1-5]_*/**/*.png
+!/results/exp0[1-5]_*/**/*.pdf
+!/results/exp02_original_18_class/**/validation_scores.npz
 
 /results/**/.*/
 /results/**/data/
@@ -38,3 +48,4 @@ Thumbs.db
 /presentations/
 /reports/
 /WISDM_Submission.zip
+/results.zip

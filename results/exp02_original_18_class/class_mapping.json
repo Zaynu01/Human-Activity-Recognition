@@ -1,0 +1,74 @@
+{
+  "A": {
+    "label": 0,
+    "activity": "Walking"
+  },
+  "B": {
+    "label": 1,
+    "activity": "Jogging"
+  },
+  "C": {
+    "label": 2,
+    "activity": "Stairs"
+  },
+  "D": {
+    "label": 3,
+    "activity": "Sitting"
+  },
+  "E": {
+    "label": 4,
+    "activity": "Standing"
+  },
+  "F": {
+    "label": 5,
+    "activity": "Typing"
+  },
+  "G": {
+    "label": 6,
+    "activity": "Brushing teeth"
+  },
+  "H": {
+    "label": 7,
+    "activity": "Eating soup"
+  },
+  "I": {
+    "label": 8,
+    "activity": "Eating chips"
+  },
+  "J": {
+    "label": 9,
+    "activity": "Eating pasta"
+  },
+  "K": {
+    "label": 10,
+    "activity": "Drinking"
+  },
+  "L": {
+    "label": 11,
+    "activity": "Eating sandwich"
+  },
+  "M": {
+    "label": 12,
+    "activity": "Kicking"
+  },
+  "O": {
+    "label": 13,
+    "activity": "Playing catch"
+  },
+  "P": {
+    "label": 14,
+    "activity": "Dribbling"
+  },
+  "Q": {
+    "label": 15,
+    "activity": "Writing"
+  },
+  "R": {
+    "label": 16,
+    "activity": "Clapping"
+  },
+  "S": {
+    "label": 17,
+    "activity": "Folding clothes"
+  }
+}

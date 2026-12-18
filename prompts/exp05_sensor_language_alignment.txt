@@ -1,0 +1,29 @@
+Section IV-E. Sensor-language alignment
+
+Exact template from project.ipynb
+{accel.capitalize()} acceleration variation and {gyro} rotation variation. Motion repeats {repeat}
+
+Values
+accel and gyro: low, moderate, high
+repeat: weakly, strongly
+
+These are training descriptions of signal statistics. The saved protocol records
+the fitted thresholds. Prediction uses the sensor window as input.
+
+Exact descriptions used in the saved experiment
+Low acceleration variation and low rotation variation. Motion repeats weakly
+Low acceleration variation and low rotation variation. Motion repeats strongly
+Low acceleration variation and moderate rotation variation. Motion repeats weakly
+Low acceleration variation and moderate rotation variation. Motion repeats strongly
+Low acceleration variation and high rotation variation. Motion repeats strongly
+Moderate acceleration variation and low rotation variation. Motion repeats weakly
+Moderate acceleration variation and low rotation variation. Motion repeats strongly
+Moderate acceleration variation and moderate rotation variation. Motion repeats weakly
+Moderate acceleration variation and moderate rotation variation. Motion repeats strongly
+Moderate acceleration variation and high rotation variation. Motion repeats weakly
+Moderate acceleration variation and high rotation variation. Motion repeats strongly
+High acceleration variation and low rotation variation. Motion repeats strongly
+High acceleration variation and moderate rotation variation. Motion repeats weakly
+High acceleration variation and moderate rotation variation. Motion repeats strongly
+High acceleration variation and high rotation variation. Motion repeats weakly
+High acceleration variation and high rotation variation. Motion repeats strongly

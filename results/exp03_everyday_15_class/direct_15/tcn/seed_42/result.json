@@ -1,0 +1,10 @@
+{
+  "model": "tcn",
+  "seed": 42,
+  "best_epoch": 14,
+  "epochs": 19,
+  "validation_macro_f1": 0.7203614037236876,
+  "validation_accuracy": 0.7354286851004576,
+  "training_seconds": 149.33059359999606,
+  "parameters": 29263
+}

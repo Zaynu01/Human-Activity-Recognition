@@ -1,0 +1,5 @@
+model,batch_size,batch_ms,amortized_window_ms,windows_per_second,devices
+cnn,1,4.381048000068404,4.381048000068404,228.2558876288017,"[PhysicalDevice(name='/physical_device:CPU:0', device_type='CPU')]"
+cnn,128,6.4172299997881055,0.050134609373344574,19946.300818924443,"[PhysicalDevice(name='/physical_device:CPU:0', device_type='CPU')]"
+tcn,1,24.256465999933425,24.256465999933425,41.2261209032983,"[PhysicalDevice(name='/physical_device:CPU:0', device_type='CPU')]"
+tcn,128,37.37699000019347,0.2920077343765115,3424.5668257218526,"[PhysicalDevice(name='/physical_device:CPU:0', device_type='CPU')]"

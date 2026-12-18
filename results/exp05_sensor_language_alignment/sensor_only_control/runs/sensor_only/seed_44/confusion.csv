@@ -1,0 +1,19 @@
+true_activity,Walking,Jogging,Stairs,Sitting,Standing,Typing,Brushing teeth,Eating soup,Eating chips,Eating pasta,Drinking,Eating sandwich,Kicking,Playing catch,Dribbling,Writing,Clapping,Folding clothes
+Walking,254,0,16,0,2,1,0,0,0,0,0,0,4,0,0,0,0,3
+Jogging,0,278,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Stairs,19,0,203,0,1,0,0,0,0,0,0,0,44,7,2,0,0,4
+Sitting,0,0,0,128,11,14,0,5,4,0,33,7,0,0,0,78,0,0
+Standing,0,0,0,6,211,7,0,5,0,3,0,39,2,1,0,0,0,6
+Typing,0,0,0,0,5,191,0,43,1,5,1,0,0,0,0,34,0,0
+Brushing teeth,0,0,1,0,10,0,247,0,0,1,1,7,0,1,1,0,10,1
+Eating soup,0,0,4,0,3,0,0,134,37,67,3,30,1,0,0,0,0,1
+Eating chips,0,0,3,0,30,11,0,9,153,14,20,37,0,0,0,2,1,0
+Eating pasta,0,0,0,1,6,7,1,52,20,150,3,17,1,4,0,0,0,18
+Drinking,0,0,0,0,25,7,0,17,20,2,163,34,0,0,0,11,0,0
+Eating sandwich,1,0,0,1,33,19,1,34,56,37,44,42,0,1,0,8,1,2
+Kicking,2,1,10,0,12,2,0,1,0,0,0,0,234,7,0,5,0,6
+Playing catch,0,0,1,0,0,1,0,3,0,0,0,0,2,258,2,0,0,7
+Dribbling,0,0,6,1,2,1,0,0,0,0,0,0,1,3,256,0,0,5
+Writing,0,0,0,8,0,2,0,45,1,18,4,0,0,0,0,201,0,1
+Clapping,27,0,3,0,2,0,23,0,0,0,0,0,1,3,8,0,199,14
+Folding clothes,1,1,7,0,2,0,1,8,2,10,1,2,6,13,0,2,0,223

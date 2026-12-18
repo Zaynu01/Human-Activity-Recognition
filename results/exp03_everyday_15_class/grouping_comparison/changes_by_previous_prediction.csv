@@ -1,0 +1,85 @@
+model,seed,previous_prediction,changed_to_eating,correct_before,correct_after
+cnn,42,Walking,0,0,0
+cnn,42,Jogging,0,0,0
+cnn,42,Stairs,1,0,0
+cnn,42,Sitting,19,2,8
+cnn,42,Standing,14,5,5
+cnn,42,Typing,5,3,1
+cnn,42,Brushing teeth,7,6,1
+cnn,42,Drinking,146,69,68
+cnn,42,Kicking,1,0,1
+cnn,42,Playing catch,3,0,3
+cnn,42,Dribbling,1,1,0
+cnn,42,Writing,18,16,2
+cnn,42,Clapping,0,0,0
+cnn,42,Folding clothes,34,13,10
+cnn,43,Walking,0,0,0
+cnn,43,Jogging,0,0,0
+cnn,43,Stairs,4,0,3
+cnn,43,Sitting,18,6,7
+cnn,43,Standing,18,8,5
+cnn,43,Typing,15,14,1
+cnn,43,Brushing teeth,13,11,0
+cnn,43,Drinking,87,46,26
+cnn,43,Kicking,5,0,5
+cnn,43,Playing catch,1,0,1
+cnn,43,Dribbling,0,0,0
+cnn,43,Writing,8,2,2
+cnn,43,Clapping,0,0,0
+cnn,43,Folding clothes,31,11,8
+cnn,44,Walking,0,0,0
+cnn,44,Jogging,0,0,0
+cnn,44,Stairs,0,0,0
+cnn,44,Sitting,16,8,4
+cnn,44,Standing,47,11,27
+cnn,44,Typing,13,10,2
+cnn,44,Brushing teeth,12,10,2
+cnn,44,Drinking,248,74,117
+cnn,44,Kicking,1,0,1
+cnn,44,Playing catch,0,0,0
+cnn,44,Dribbling,0,0,0
+cnn,44,Writing,8,5,0
+cnn,44,Clapping,0,0,0
+cnn,44,Folding clothes,54,16,12
+tcn,42,Walking,0,0,0
+tcn,42,Jogging,0,0,0
+tcn,42,Stairs,0,0,0
+tcn,42,Sitting,24,5,7
+tcn,42,Standing,2,1,0
+tcn,42,Typing,3,1,1
+tcn,42,Brushing teeth,10,3,7
+tcn,42,Drinking,37,12,18
+tcn,42,Kicking,0,0,0
+tcn,42,Playing catch,0,0,0
+tcn,42,Dribbling,0,0,0
+tcn,42,Writing,5,2,1
+tcn,42,Clapping,2,0,1
+tcn,42,Folding clothes,11,6,1
+tcn,43,Walking,0,0,0
+tcn,43,Jogging,0,0,0
+tcn,43,Stairs,2,0,0
+tcn,43,Sitting,11,5,2
+tcn,43,Standing,15,3,9
+tcn,43,Typing,5,3,0
+tcn,43,Brushing teeth,5,1,3
+tcn,43,Drinking,59,18,37
+tcn,43,Kicking,0,0,0
+tcn,43,Playing catch,0,0,0
+tcn,43,Dribbling,7,0,2
+tcn,43,Writing,5,1,1
+tcn,43,Clapping,0,0,0
+tcn,43,Folding clothes,19,8,7
+tcn,44,Walking,1,0,0
+tcn,44,Jogging,0,0,0
+tcn,44,Stairs,2,0,2
+tcn,44,Sitting,48,2,23
+tcn,44,Standing,8,1,2
+tcn,44,Typing,22,17,0
+tcn,44,Brushing teeth,6,2,4
+tcn,44,Drinking,170,64,76
+tcn,44,Kicking,0,0,0
+tcn,44,Playing catch,0,0,0
+tcn,44,Dribbling,0,0,0
+tcn,44,Writing,7,2,1
+tcn,44,Clapping,2,0,1
+tcn,44,Folding clothes,29,14,7

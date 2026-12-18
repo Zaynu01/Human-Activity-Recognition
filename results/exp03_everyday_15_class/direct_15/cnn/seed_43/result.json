@@ -1,0 +1,10 @@
+{
+  "model": "cnn",
+  "seed": 43,
+  "best_epoch": 43,
+  "epochs": 48,
+  "validation_macro_f1": 0.7944952919751944,
+  "validation_accuracy": 0.8000795703202705,
+  "training_seconds": 67.85053970001172,
+  "parameters": 12271
+}

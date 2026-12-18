@@ -1,0 +1,51 @@
+{
+  "search": {
+    "cnn": {
+      "default": {},
+      "lower_lr": {
+        "learning_rate": 0.0005
+      },
+      "dropout_015": {
+        "dropout": 0.15
+      },
+      "dropout_000": {
+        "dropout": 0.0
+      }
+    },
+    "tcn": {
+      "default": {},
+      "lower_lr": {
+        "learning_rate": 0.0005
+      },
+      "dropout_015": {
+        "dropout": 0.15
+      },
+      "dropout_000": {
+        "dropout": 0.0
+      },
+      "four_blocks": {
+        "blocks": 4
+      }
+    }
+  },
+  "default": {
+    "learning_rate": 0.001,
+    "dropout": 0.3,
+    "blocks": 5
+  },
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "max_epochs": 50,
+  "patience": 5,
+  "batch_size": 128,
+  "training_labels": 18,
+  "selection": "validation_15_macro_f1_then_18_label_loss",
+  "ranking": "best_non_default_seed_42_then_recheck_pair_on_43_and_44",
+  "keras": "3.15.1",
+  "torch": "2.7.1+cu128",
+  "train_ids_sha256": "975f37548d99cf4b628660fc387ef96cca35e643e283ae416e7871f09f93b95a",
+  "val_ids_sha256": "0cd05af0d863210e42f07dd40e56240f6a9261b646e5b97efd4b75041963f1d9"
+}
