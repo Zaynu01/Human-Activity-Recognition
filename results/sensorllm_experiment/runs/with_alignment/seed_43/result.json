@@ -1,0 +1,21 @@
+{
+  "arm": "with_alignment",
+  "seed": 43,
+  "epoch": 13,
+  "accuracy": 0.6606325840461508,
+  "macro_f1": 0.6678513364132835,
+  "macro_precision": 0.6906207616366378,
+  "macro_recall": 0.6611949196216522,
+  "frozen_parameters": 49552128,
+  "trainable_parameters": 59890,
+  "model_weight_mib": 94.74164581298828,
+  "checkpoint_bytes": 243383,
+  "alignment_seconds": 26.203237800014904,
+  "classification_seconds": 108.39843339999788,
+  "alignment_peak_gpu_mib": 346.5,
+  "classification_peak_gpu_mib": 295.7,
+  "trend_accuracy_before": 0.016311584040522575,
+  "trend_accuracy_after": 0.5788947939872742,
+  "initial_encoder_sha256": "4f03afc00f54d9b7ca71352a3c214dd065c47e515b9eac6fa6b5db2337a21790",
+  "initial_head_sha256": "542a8f4b0ca0f07128cacac0981c6b4aa1f39f4ac7c64b2d32c5e18299387e3d"
+}

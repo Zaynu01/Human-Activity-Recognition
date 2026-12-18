@@ -1,0 +1,7 @@
+model,seed,switched_to_eating,true_eating_recovered,true_drinking_lost,other_correct_predictions_lost,still_wrong,net_correct
+cnn,42,249,99,69,46,35,-16
+cnn,43,200,58,46,52,44,-40
+cnn,44,399,165,74,60,100,31
+tcn,42,94,36,12,18,28,6
+tcn,43,128,61,18,21,28,22
+tcn,44,295,116,64,38,77,14

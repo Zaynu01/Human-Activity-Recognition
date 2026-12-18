@@ -1,0 +1,19 @@
+{
+  "model": "cnn",
+  "candidate": "dropout_015",
+  "seed": 42,
+  "learning_rate": 0.001,
+  "dropout": 0.15,
+  "blocks": 5,
+  "best_epoch": 23,
+  "epochs": 28,
+  "parameters": 12466,
+  "accuracy_18": 0.7037994827929183,
+  "macro_f1_18": 0.7012934309932817,
+  "accuracy_15": 0.797493534911478,
+  "macro_f1_15": 0.7911929911057868,
+  "eating_recall": 0.84375,
+  "drinking_recall": 0.6917562724014337,
+  "seconds": 46.919700500002364,
+  "peak_gpu_mib": 26.5634765625
+}

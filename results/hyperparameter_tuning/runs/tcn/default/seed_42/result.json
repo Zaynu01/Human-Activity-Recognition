@@ -1,0 +1,19 @@
+{
+  "model": "tcn",
+  "candidate": "default",
+  "seed": 42,
+  "learning_rate": 0.001,
+  "dropout": 0.3,
+  "blocks": 5,
+  "best_epoch": 15,
+  "epochs": 20,
+  "parameters": 29362,
+  "accuracy_18": 0.6707777998806446,
+  "macro_f1_18": 0.6708707410039549,
+  "accuracy_15": 0.7650686294012333,
+  "macro_f1_15": 0.7649048084186039,
+  "eating_recall": 0.8098214285714286,
+  "drinking_recall": 0.6236559139784946,
+  "seconds": 82.00694479999947,
+  "peak_gpu_mib": 146.8603515625
+}

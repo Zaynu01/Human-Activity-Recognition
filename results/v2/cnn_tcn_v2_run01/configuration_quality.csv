@@ -1,0 +1,11 @@
+configuration,split,channels,participants,activities,windows,reference_windows,discarded_windows,retention_percent,missing_or_short_groups,no_overlap_groups,clock_policy
+watch_accel,train,3,35,18,21628,21894,266,98.785055266283,11,0,same_device_shared_timestamps_no_offsets
+watch_accel,validation,3,8,18,5027,5028,1,99.98011137629275,0,0,same_device_shared_timestamps_no_offsets
+watch_gyro,train,3,35,18,21628,21630,2,99.9907535829866,11,0,same_device_shared_timestamps_no_offsets
+watch_gyro,validation,3,8,18,5027,5027,0,100.0,0,0,same_device_shared_timestamps_no_offsets
+watch_accel_gyro,train,6,35,18,21628,21894,266,98.785055266283,11,0,same_device_shared_timestamps_no_offsets
+watch_accel_gyro,validation,6,8,18,5027,5028,1,99.98011137629275,0,0,same_device_shared_timestamps_no_offsets
+phone_accel,train,3,35,18,21715,21994,279,98.73147221969629,9,1,same_device_shared_timestamps_no_offsets
+phone_accel,validation,3,8,18,5011,5077,66,98.70001969667126,1,0,same_device_shared_timestamps_no_offsets
+phone_accel_gyro,train,6,35,18,21715,21994,279,98.73147221969629,9,1,same_device_shared_timestamps_no_offsets
+phone_accel_gyro,validation,6,8,18,5011,5077,66,98.70001969667126,1,0,same_device_shared_timestamps_no_offsets

@@ -1,0 +1,16 @@
+true_activity,Walking,Jogging,Stairs,Sitting,Standing,Typing,Brushing teeth,Eating,Drinking,Kicking,Playing catch,Dribbling,Writing,Clapping,Folding clothes
+Walking,795,0,21,0,0,4,0,1,0,7,0,0,1,0,11
+Jogging,0,840,0,0,0,0,0,0,0,0,0,0,0,0,0
+Stairs,170,11,502,0,1,0,0,3,0,107,4,4,1,0,37
+Sitting,0,0,0,445,65,41,7,102,80,0,0,0,96,0,4
+Standing,1,0,1,50,594,1,0,116,45,4,1,1,2,1,23
+Typing,0,0,0,24,14,470,0,82,70,0,11,0,114,0,55
+Brushing teeth,0,1,1,26,26,0,658,83,15,9,0,2,0,17,2
+Eating,0,0,6,116,31,30,31,2697,352,14,0,6,16,5,56
+Drinking,0,0,0,62,18,0,0,235,506,0,0,13,2,1,0
+Kicking,20,0,40,2,27,0,0,0,0,669,2,3,14,0,63
+Playing catch,0,2,1,5,2,0,0,5,0,7,750,16,0,0,34
+Dribbling,3,0,1,2,1,9,0,4,0,2,6,704,1,7,85
+Writing,0,0,0,6,16,25,0,168,59,0,0,0,560,0,6
+Clapping,0,3,5,0,0,1,46,1,0,0,0,75,0,656,53
+Folding clothes,2,0,9,1,8,0,0,118,3,6,2,1,8,16,663

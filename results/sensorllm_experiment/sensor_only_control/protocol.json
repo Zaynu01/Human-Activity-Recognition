@@ -1,0 +1,16 @@
+{
+  "comparison": "sensor_only_mean_pooling_vs_frozen_smolllm_without_alignment",
+  "epochs": 14,
+  "batch_size": 96,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "optimizer": "AdamW",
+  "learning_rate": 0.001,
+  "weight_decay": 0,
+  "training_device": "cuda",
+  "torch_version": "2.7.1+cu128",
+  "reference_protocol_sha256": "5f55c0fb7a225adfdfed60725ebefacf4cca510779499e4398717e9deea042a4"
+}

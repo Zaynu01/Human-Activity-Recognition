@@ -1,0 +1,20 @@
+{
+  "configuration": "watch_accel_gyro",
+  "rule": "top_two_seed42_then_three_seed_mean_f1_with_0.01_simplicity_tolerance",
+  "candidates": [
+    {
+      "configuration": "watch_accel_gyro",
+      "mean_macro_f1": 0.7108466251993041,
+      "std_macro_f1": 0.015054980517693264,
+      "channels": 6,
+      "retention": 0.9900824604412748
+    },
+    {
+      "configuration": "watch_accel",
+      "mean_macro_f1": 0.6855955637344374,
+      "std_macro_f1": 0.0026383110964023192,
+      "channels": 3,
+      "retention": 0.9900824604412748
+    }
+  ]
+}

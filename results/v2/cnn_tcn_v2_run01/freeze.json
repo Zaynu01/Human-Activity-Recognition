@@ -1,0 +1,102 @@
+{
+  "configuration": "watch_accel_gyro",
+  "protocol": {
+    "split": {
+      "seed": 42,
+      "participants": {
+        "train": [
+          1603,
+          1604,
+          1605,
+          1607,
+          1609,
+          1610,
+          1615,
+          1616,
+          1617,
+          1618,
+          1620,
+          1621,
+          1623,
+          1624,
+          1625,
+          1626,
+          1627,
+          1628,
+          1629,
+          1630,
+          1631,
+          1632,
+          1634,
+          1637,
+          1638,
+          1639,
+          1640,
+          1641,
+          1642,
+          1643,
+          1645,
+          1646,
+          1647,
+          1648,
+          1650
+        ],
+        "validation": [
+          1600,
+          1606,
+          1611,
+          1612,
+          1619,
+          1622,
+          1635,
+          1644
+        ],
+        "test": [
+          1601,
+          1602,
+          1608,
+          1613,
+          1614,
+          1633,
+          1636,
+          1649
+        ]
+      }
+    },
+    "preprocessing": {
+      "sample_rate": 20,
+      "window_samples": 100,
+      "stride_samples": 100,
+      "gap_seconds": 0.25,
+      "filter_above_hz": 22.0,
+      "filter_cutoff_hz": 8.0,
+      "filter_order": 8,
+      "normalization_fit": "unique_aligned_training_readings_including_tails"
+    },
+    "training": {
+      "learning_rate": 0.001,
+      "batch_size": 128,
+      "max_epochs": 50,
+      "patience": 5,
+      "selection": "macro_f1_then_lower_loss",
+      "seeds": [
+        42,
+        43,
+        44
+      ]
+    }
+  },
+  "dataset_fingerprint": "5482a970c0489c52a75ef6757bcdfe22582259e2d07d32125fb6808ac77d639c",
+  "dataset_metadata_sha256": "cbc15f9ce59c415ff6cdc03bfa78f95597834750791414a7cee5fff74dfee63d",
+  "window_metadata_sha256": "2bc6f0c0b4f2aca61e84c421a8a855331d4f050089b0c78280b6dc596a8eb45d",
+  "selection_sha256": "1609f1a2a79c2f368f8d1b1d8ba77e4479bcb15e9e1ae283573f5991b3e5484b",
+  "models": {
+    "results\\v2\\cnn_tcn_v2_run01\\runs\\watch_accel_gyro\\cnn\\seed_42\\best.keras": "37819ee979cf0fa608faaa096f68b37a2e9720fc62e5b1967c764be4d1d64b82",
+    "results\\v2\\cnn_tcn_v2_run01\\runs\\watch_accel_gyro\\cnn\\seed_43\\best.keras": "dedf9929017cf9eeb4f192c1a177d5371a76bcfbe26994be75f0ea57e5ce9720",
+    "results\\v2\\cnn_tcn_v2_run01\\runs\\watch_accel_gyro\\cnn\\seed_44\\best.keras": "f08149fee1b54e21f8c3fe0db0c4e1988bf37f6341e6d65f24a91eb055abb9a5",
+    "results\\v2\\cnn_tcn_v2_run01\\runs\\watch_accel_gyro\\tcn\\seed_42\\best.keras": "c8caa09c4a055de6ea3ebd7df7597170d6aca1db61c710ca08ca59738a98e21d",
+    "results\\v2\\cnn_tcn_v2_run01\\runs\\watch_accel_gyro\\tcn\\seed_43\\best.keras": "8a76b91f9290d0a8881916f5c922db4020afc7c37189452ec51e37a9a57f6573",
+    "results\\v2\\cnn_tcn_v2_run01\\runs\\watch_accel_gyro\\tcn\\seed_44\\best.keras": "070ff617908740dfc807c7112f7a38ee018afd5cee4a4cb517ca08a264bf0c24"
+  },
+  "test_policy": "goal_authorizes_CNN_TCN_test_after_development_freeze; SensorLLM_deferred"
+}

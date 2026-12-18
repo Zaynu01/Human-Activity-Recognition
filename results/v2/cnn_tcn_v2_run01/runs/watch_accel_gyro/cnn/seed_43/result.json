@@ -1,0 +1,82 @@
+{
+  "configuration": "watch_accel_gyro",
+  "model": "cnn",
+  "seed": 43,
+  "smoke": false,
+  "training": {
+    "learning_rate": 0.001,
+    "batch_size": 128,
+    "max_epochs": 50,
+    "patience": 5,
+    "selection": "macro_f1_then_lower_loss",
+    "seeds": [
+      42,
+      43,
+      44
+    ]
+  },
+  "epochs": 49,
+  "best_epoch": 44,
+  "selection_f1": 0.7223059113912451,
+  "selection_loss": 1.0357967615127563,
+  "training_seconds": 48.33047319999605,
+  "parameters": 12466,
+  "weight_bytes": 49864,
+  "checkpoint_bytes": 182174,
+  "dataset_fingerprint": "5482a970c0489c52a75ef6757bcdfe22582259e2d07d32125fb6808ac77d639c",
+  "channels": [
+    "watch_accel_x",
+    "watch_accel_y",
+    "watch_accel_z",
+    "watch_gyro_x",
+    "watch_gyro_y",
+    "watch_gyro_z"
+  ],
+  "normalization": {
+    "mean": [
+      0.597250174545844,
+      -4.605356190903951,
+      2.0488970402441358,
+      -0.023362829321449747,
+      -0.034088153703135345,
+      0.020280817625115286
+    ],
+    "scale": [
+      6.893781734583202,
+      4.81625198316304,
+      5.069468074506207,
+      1.4685970519023575,
+      1.393444592618596,
+      1.3478167946561592
+    ]
+  },
+  "tensorflow_version": "2.21.0",
+  "validation": {
+    "accuracy": 0.7153371792321465,
+    "macro_precision": 0.7516522815802328,
+    "macro_recall": 0.7158016500079525,
+    "macro_f1": 0.7223059113912451,
+    "windows": 5027,
+    "participants": 8
+  },
+  "class_codes": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "J",
+    "K",
+    "L",
+    "M",
+    "O",
+    "P",
+    "Q",
+    "R",
+    "S"
+  ]
+}
