@@ -26,40 +26,13 @@ Thumbs.db
 *.npy
 *.npz
 
-# Keep compact results and the saved predictions used to verify project.ipynb.
 /results/**
 !/results/**/
-!/results/cnn_diagnostics/comparison.csv
-!/results/direct_15_class_experiment/**/*.csv
-!/results/everyday_activity_evaluation/*.csv
-!/results/grouped_activity_experiment/*.csv
-!/results/hyperparameter_tuning/*.csv
-!/results/summed_eating_probabilities_experiment/*.csv
-!/results/sensorllm_experiment/**/*.csv
-!/results/v2/cnn_tcn_v2_run01/*.csv
-!/results/v2/cnn_tcn_v2_run01/runs/watch_accel_gyro/**/*.csv
-!/results/v2/cnn_tcn_v2_run01/runs/watch_accel_gyro/*/seed_*/validation_scores.npz
-!/results/**/protocol.json
-!/results/**/result.json
-!/results/phone_acc_participant_split.json
-!/results/v2/cnn_tcn_v2_run01/class_mapping.json
-!/results/v2/cnn_tcn_v2_run01/selection.json
-!/results/v2/cnn_tcn_v2_run01/freeze.json
 
-# Keep local packages, pretrained weights, and new runs out of Git.
 /results/**/.*/
 /results/**/data/
-/results/**/pretrained/
-/results/**/smoke/
-/results/notebook_reproduction/
-/results/cnn_smoke/
-/results/cnn_full/
 
-# The consolidated project notebook is the submission source.
 /direct_15_class_experiment.ipynb
-/grouped_activity_experiment.ipynb
-/hyperparameter_tuning.ipynb
-/sensorllm_experiment.ipynb
 /summed_eating_probabilities_experiment.ipynb
 /notes.txt
 /presentations/
